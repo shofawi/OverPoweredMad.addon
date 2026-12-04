@@ -1,0 +1,32 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "overpoweredmad:dirt_mace"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "priority": 0,
+    "assume_symmetry": true,
+    "pattern": [
+      "DDD",
+      " D ",
+      " D "
+    ],
+    "key": {
+      "D": {
+        "item": "minecraft:dirt"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:dirt"
+      }
+    ],
+    "result": {
+      "item": "minecraft:mace",
+      "count": 1
+    }
+  }
+}

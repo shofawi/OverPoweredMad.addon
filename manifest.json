@@ -1,0 +1,35 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "§6§lOverpowered§d§lMad",
+    "description": "§7Pegang item untuk enchant otomatis. Ambil Dirt atau blok harian lalu buka Recipe Book di Crafting Table untuk craft perlengkapan. Achievement tetap aktif.",
+    "uuid": "1512bfd1-d554-4b72-8606-c057bfb327da",
+    "version": [
+      1,
+      0,
+      1
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "8dae0030-e807-4271-a5d0-811fa30f5187",
+      "version": [
+        1,
+        0,
+        1
+      ]
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "OverpoweredMad"
+    ],
+    "product_type": "addon"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format_version": "1.20.80",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "overpoweredmad:dirt_ancient_debris"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "priority": 0,
+    "assume_symmetry": true,
+    "pattern": [
+      "D D",
+      " D "
+    ],
+    "key": {
+      "D": {
+        "item": "minecraft:dirt"
+      }
+    },
+    "unlock": [
+      {
+        "item": "minecraft:dirt"
+      }
+    ],
+    "result": {
+      "item": "minecraft:ancient_debris",
+      "count": 64
+    }
+  }
+}
